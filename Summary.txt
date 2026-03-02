@@ -1,0 +1,5 @@
+Commands that I used ;mkdir to create are Folders cd ; to navigate in the folders. cd .. ; to go back. cd ../ ; helps to back one step. touch ; to create afile. mv ; used to move the files. cp source/ destination/
+why was tha command correct? they were coorrect because I used them on the right place according to the task.
+The mistakes that I encountered ? when I entered was using the command of navigating without any directory.
+Why is moving different from copying ? moving will takea folder  delete commands; A normal delete command (like rmdir) only works on an empty folder. If the folder contains files or subfolders, the system prevents deletion to protect the data.
+What happens if you try to rename a folder that doesn't exits? ; If you try to rename a folder that doesn't exist the system will show an error message because it cannot find the folder.
